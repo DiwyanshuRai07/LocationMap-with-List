@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">MVLChain</string>
+    <string name="aqi">aqi: </string>
+    <string name="save">Save</string>
+    <string name="nickname">Nickname</string>
+    <string name="point_a">A</string>
+    <string name="point_b">B</string>
+    <string name="set_a">Set A</string>
+    <string name="set_b">Set B</string>
+    <string name="book">Book</string>
+    <string name="price">Price</string>
+    <string name="total_count">Total Count</string>
+    <string name="total_price">Total Price</string>
+    <string name="error_no_internet">No Internet, Please try again.</string>
+    <string name="error_unknown_generic">Under testing.</string>
+    <string name="common_Button">V</string>
+</resources>
